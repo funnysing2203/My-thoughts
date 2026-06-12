@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>❤️ A Special Message ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Noto Serif Devanagari',serif;
+    min-height:100vh;
+    overflow-x:hidden;
+    background:linear-gradient(-45deg,#ffdde1,#ee9ca7,#ffd1dc,#fff0f5);
+    background-size:400% 400%;
+    animation:bgMove 12s ease infinite;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.container{
+    text-align:center;
+    padding:20px;
+}
+
+.card{
+    display:none;
+    max-width:900px;
+    background:rgba(255,255,255,0.95);
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.15);
+    animation:fadeIn 2s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.open-btn{
+    padding:18px 35px;
+    border:none;
+    border-radius:50px;
+    background:#ff4d6d;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 8px 20px rgba(255,77,109,0.4);
+}
+
+.open-btn:hover{
+    transform:scale(1.08);
+}
+
+.poem{
+    text-align:left;
+    line-height:2.2;
+    font-size:24px;
+    color:#5a3d3d;
+}
+
+.title{
+    color:#d63384;
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.end{
+    margin-top:40px;
+    text-align:center;
+    font-size:32px;
+    color:#d63384;
+    font-weight:bold;
+}
+
+.heart{
+    position:fixed;
+    font-size:24px;
+    animation:float 8s linear infinite;
+    opacity:0.7;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(100vh);
+        opacity:0;
+    }
+    20%{
+        opacity:0.8;
+    }
+    100%{
+        transform:translateY(-120px);
+        opacity:0;
+    }
+}
+
+.intro{
+    color:white;
+    text-shadow:0 2px 10px rgba(0,0,0,0.2);
+}
+
+.intro h1{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.intro p{
+    font-size:24px;
+    margin-bottom:30px;
+}
+
+@media(max-width:768px){
+
+.poem{
+    font-size:18px;
+}
+
+.title{
+    font-size:30px;
+}
+
+.intro h1{
+    font-size:34px;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="intro" id="intro">
+    <h1>❤️❤️ A Special Message ❤️❤️</h1>
+    <p>मेरे हृदय की कुछ भावनाएँ आपके लिए... 🌹</p>
+
+    <button class="open-btn" onclick="showPoem()">
+        💌 Open My Heart
+    </button>
+</div>
+
+<div class="card" id="poemCard">
+
+<h2 class="title">🌹 Just for You ! 🌹</h2>
+
+<div class="poem">
+
+✨ इस संसार में कर्मों की क्या विचित्र माया है,<br>
+मुझ कोटा के लड़के को, आप दिल्ली की उत्तम कन्या से मिलवाया है। ❤️<br><br>
+
+🌸 न जाने किन अच्छे कर्मों के फल स्वरूप मुझे आपसे मिलने का मौका मिला,<br>
+कई पुण्य कर्मों का उदय हुआ तब जाके मुझे ये सौभाग्य मिला। 💖<br><br>
+
+🌹 कुदरत ने भी क्या खूब खेल रचाया है,<br>
+आपसे मुलाक़ात करने के लिए मुझे 6 दिनों का लंबा इंतज़ार कराया है। ⏳❤️<br><br>
+
+💫 आपसे जब आमने-सामने मुलाक़ात हुई तो यही पाया है,<br>
+इस संसार में हर नायाब चीज़ को पाने में समय लगता है। 🌷<br><br>
+
+🙏 मैं अपनी क्या बात करूँ, मैं धन्य हूँ जो मुझे “श्रेष्ठ” जिन धर्म मिला,<br>
+क्या उत्तम संयोग है मेरा, दोनों हाथों की “रेखा” में “मणि” का “M” मिला। 💎❤️<br><br>
+
+🌺 माँ के बाद जिन 2 कन्याओं का मेरे जीवन में उच्च स्थान है,<br>
+संयोग ऐसा है कि उन दोनों का Birthday एक ही दिन 8 March को आता है। 🎂💐<br><br>
+
+✈️ आपकी hobby traveling में आपका travel buddy<br>
+और योगा में आपका yoga partner बनना चाहता हूँ। 🧘❤️<br>
+
+📚 आपकी reading में आप मेरी वक्ता बनें,<br>
+और मैं आपका श्रोता बनना चाहता हूँ। 💞<br><br>
+
+🤝 सुख में आपका साथी बनकर,<br>
+दुख में आपकी ढाल बनना चाहता हूँ। 🛡️❤️<br>
+
+🌍 इस नायाब मनुष्य जीवन को<br>
+आपके साथ व्यतीत करना चाहता हूँ। 💖<br><br>
+
+✨ मैं सर्व गुण संपन्न तो नहीं,<br>
+क्योंकि इस पंचम काल में जो जन्मा हूँ,<br>
+
+लेकिन आपको हमेशा साता में रखूँगा,<br>
+ख़ुद पर इतना एतबार रखता हूँ। ❤️🙏<br><br>
+
+💍 आपका जीवन भर के लिए हाथ थामना चाहता हूँ,<br>
+साथ चाहता हूँ, बस इसी की इच्छा करता हूँ।<br><br>
+
+🌎 इस लोक से पर लोक तक का,<br>
+🌄 भरत क्षेत्र से विदेह क्षेत्र तक का,<br>
+🌟 और मनुष्य लोक से सिद्ध लोक तक का ये सफ़र,<br>
+
+❤️ आपके साथ समाप्त करना चाहता हूँ। ❤️
+
+</div>
+
+<div class="end">
+🌹 Forever With You 🌹
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function showPoem(){
+    document.getElementById("intro").style.display="none";
+    document.getElementById("poemCard").style.display="block";
+}
+
+function createHeart(){
+    const heart=document.createElement("div");
+    heart.className="heart";
+    heart.innerHTML=Math.random()>0.5 ? "❤️" : "💖";
+
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.fontSize=(20+Math.random()*25)+"px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },8000);
+}
+
+setInterval(createHeart,500);
+
+</script>
+
+</body>
+</html>
