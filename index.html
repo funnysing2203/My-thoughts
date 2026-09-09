@@ -1,252 +1,1627 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>❤️ A Special Message ❤️</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+<title>DIL vs FIL 😂</title>
 
 <style>
 
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+* {
+    box-sizing: border-box;
 }
 
-body{
-    font-family:'Noto Serif Devanagari',serif;
-    min-height:100vh;
-    overflow-x:hidden;
-    background:linear-gradient(-45deg,#ffdde1,#ee9ca7,#ffd1dc,#fff0f5);
-    background-size:400% 400%;
-    animation:bgMove 12s ease infinite;
-    display:flex;
-    justify-content:center;
-    align-items:center;
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(#ffd6e7, #fff3f8);
+    font-family: Arial, Helvetica, sans-serif;
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-@keyframes bgMove{
-    0%{background-position:0% 50%;}
-    50%{background-position:100% 50%;}
-    100%{background-position:0% 50%;}
+.container {
+    width: 100%;
+    max-width: 1200px;
+    text-align: center;
 }
 
-.container{
-    text-align:center;
-    padding:20px;
+/* ========================= */
+/* INTRO                     */
+/* ========================= */
+
+#message {
+    font-size: clamp(24px, 4vw, 48px);
+    font-weight: 900;
+    color: #222;
+    margin-bottom: 20px;
+    min-height: 65px;
 }
 
-.card{
-    display:none;
-    max-width:900px;
-    background:rgba(255,255,255,0.95);
-    padding:40px;
-    border-radius:25px;
-    box-shadow:0 15px 40px rgba(0,0,0,0.15);
-    animation:fadeIn 2s ease;
+#nextBtn {
+    border: none;
+    background: #ff4081;
+    color: white;
+
+    padding: 16px 30px;
+
+    font-size: 20px;
+    font-weight: 900;
+
+    border-radius: 40px;
+
+    cursor: pointer;
+
+    box-shadow: 0 6px 0 #c2185b;
 }
 
-@keyframes fadeIn{
-    from{
-        opacity:0;
-        transform:translateY(40px);
+#nextBtn:hover {
+    transform: translateY(-2px);
+}
+
+#nextBtn:active {
+    transform: translateY(4px);
+    box-shadow: 0 2px 0 #c2185b;
+}
+
+#finalText {
+    display: none;
+
+    font-size: clamp(26px, 5vw, 60px);
+    font-weight: 1000;
+
+    color: #e91e63;
+
+    margin-bottom: 5px;
+
+    text-shadow: 3px 3px 0 white;
+}
+
+/* ========================= */
+/* SCENE                     */
+/* ========================= */
+
+#scene {
+    width: 100%;
+    max-width: 1150px;
+    height: auto;
+
+    display: none;
+
+    margin: 0 auto;
+}
+
+
+/* ================================================= */
+/* CHARACTER BODY MOVEMENT                           */
+/* ================================================= */
+
+#daughter,
+#father {
+    animation: bodyBounce 0.55s infinite ease-in-out;
+}
+
+@keyframes bodyBounce {
+
+    0% {
+        transform: translateY(0px);
     }
-    to{
-        opacity:1;
-        transform:translateY(0);
+
+    50% {
+        transform: translateY(-7px);
     }
-}
 
-.open-btn{
-    padding:18px 35px;
-    border:none;
-    border-radius:50px;
-    background:#ff4d6d;
-    color:white;
-    font-size:20px;
-    cursor:pointer;
-    transition:0.3s;
-    box-shadow:0 8px 20px rgba(255,77,109,0.4);
-}
-
-.open-btn:hover{
-    transform:scale(1.08);
-}
-
-.poem{
-    text-align:left;
-    line-height:2.2;
-    font-size:24px;
-    color:#5a3d3d;
-}
-
-.title{
-    color:#d63384;
-    font-size:42px;
-    margin-bottom:20px;
-}
-
-.end{
-    margin-top:40px;
-    text-align:center;
-    font-size:32px;
-    color:#d63384;
-    font-weight:bold;
-}
-
-.heart{
-    position:fixed;
-    font-size:24px;
-    animation:float 8s linear infinite;
-    opacity:0.7;
-}
-
-@keyframes float{
-    0%{
-        transform:translateY(100vh);
-        opacity:0;
+    100% {
+        transform: translateY(0px);
     }
-    20%{
-        opacity:0.8;
+
+}
+
+
+/* ================================================= */
+/* DIL ARMS                                          */
+/* ================================================= */
+
+#daughterArmLeft {
+
+    animation: daughterLeftArm 0.55s infinite ease-in-out;
+
+    transform-box: view-box;
+    transform-origin: 405px 340px;
+}
+
+#daughterArmRight {
+
+    animation: daughterRightArm 0.55s infinite ease-in-out;
+
+    transform-box: view-box;
+    transform-origin: 495px 340px;
+}
+
+
+@keyframes daughterLeftArm {
+
+    0% {
+        transform: rotate(22deg);
     }
-    100%{
-        transform:translateY(-120px);
-        opacity:0;
+
+    50% {
+        transform: rotate(-25deg);
     }
+
+    100% {
+        transform: rotate(22deg);
+    }
+
 }
 
-.intro{
-    color:white;
-    text-shadow:0 2px 10px rgba(0,0,0,0.2);
+
+@keyframes daughterRightArm {
+
+    0% {
+        transform: rotate(-25deg);
+    }
+
+    50% {
+        transform: rotate(28deg);
+    }
+
+    100% {
+        transform: rotate(-25deg);
+    }
+
 }
 
-.intro h1{
-    font-size:48px;
-    margin-bottom:20px;
+
+/* ================================================= */
+/* DIL LEGS                                          */
+/* ================================================= */
+
+#daughterLegLeft {
+
+    animation: daughterLeftLeg 0.55s infinite ease-in-out;
+
+    transform-box: view-box;
+    transform-origin: 425px 450px;
 }
 
-.intro p{
-    font-size:24px;
-    margin-bottom:30px;
+#daughterLegRight {
+
+    animation: daughterRightLeg 0.55s infinite ease-in-out;
+
+    transform-box: view-box;
+    transform-origin: 485px 450px;
 }
 
-@media(max-width:768px){
 
-.poem{
-    font-size:18px;
+@keyframes daughterLeftLeg {
+
+    0% {
+        transform: rotate(25deg);
+    }
+
+    50% {
+        transform: rotate(-25deg);
+    }
+
+    100% {
+        transform: rotate(25deg);
+    }
+
 }
 
-.title{
-    font-size:30px;
+
+@keyframes daughterRightLeg {
+
+    0% {
+        transform: rotate(-25deg);
+    }
+
+    50% {
+        transform: rotate(25deg);
+    }
+
+    100% {
+        transform: rotate(-25deg);
+    }
+
 }
 
-.intro h1{
-    font-size:34px;
+
+/* ================================================= */
+/* FIL ARMS                                          */
+/* ================================================= */
+
+#fatherArmLeft {
+
+    animation: fatherLeftArm 0.6s infinite ease-in-out;
+
+    transform-box: view-box;
+    transform-origin: 755px 340px;
 }
+
+#fatherArmRight {
+
+    animation: fatherRightArm 0.6s infinite ease-in-out;
+
+    transform-box: view-box;
+    transform-origin: 845px 340px;
+}
+
+
+@keyframes fatherLeftArm {
+
+    0% {
+        transform: rotate(20deg);
+    }
+
+    50% {
+        transform: rotate(-20deg);
+    }
+
+    100% {
+        transform: rotate(20deg);
+    }
+
+}
+
+
+@keyframes fatherRightArm {
+
+    0% {
+        transform: rotate(-20deg);
+    }
+
+    50% {
+        transform: rotate(20deg);
+    }
+
+    100% {
+        transform: rotate(-20deg);
+    }
+
+}
+
+
+/* ================================================= */
+/* FIL LEGS                                          */
+/* ================================================= */
+
+#fatherLegLeft {
+
+    animation: fatherLeftLeg 0.6s infinite ease-in-out;
+
+    transform-box: view-box;
+    transform-origin: 775px 450px;
+}
+
+#fatherLegRight {
+
+    animation: fatherRightLeg 0.6s infinite ease-in-out;
+
+    transform-box: view-box;
+    transform-origin: 835px 450px;
+}
+
+
+@keyframes fatherLeftLeg {
+
+    0% {
+        transform: rotate(22deg);
+    }
+
+    50% {
+        transform: rotate(-22deg);
+    }
+
+    100% {
+        transform: rotate(22deg);
+    }
+
+}
+
+
+@keyframes fatherRightLeg {
+
+    0% {
+        transform: rotate(-22deg);
+    }
+
+    50% {
+        transform: rotate(22deg);
+    }
+
+    100% {
+        transform: rotate(-22deg);
+    }
+
+}
+
+
+/* ================================================= */
+/* MOTION                                             */
+/* ================================================= */
+
+.motion {
+    animation: motionBlink 0.45s infinite alternate;
+}
+
+@keyframes motionBlink {
+
+    from {
+        opacity: 0.25;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+
+/* ================================================= */
+/* SWEAT                                              */
+/* ================================================= */
+
+.sweat {
+    animation: sweatMove 0.5s infinite alternate;
+}
+
+@keyframes sweatMove {
+
+    from {
+        opacity: 0.3;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+
+/* ================================================= */
+/* BONK                                               */
+/* ================================================= */
+
+#bonk {
+    display: none;
 }
 
 </style>
 </head>
 
+
 <body>
+
 
 <div class="container">
 
-<div class="intro" id="intro">
-    <h1>❤️❤️ A Special Message ❤️❤️</h1>
-    <p>मेरे हृदय की कुछ भावनाएँ आपके लिए... 🌹</p>
 
-    <button class="open-btn" onclick="showPoem()">
-        💌 Open My Heart
+    <!-- ========================================= -->
+    <!-- INTRO                                     -->
+    <!-- ========================================= -->
+
+    <div id="message">
+        Do you want to see something crazy? 😂
+    </div>
+
+
+    <button id="nextBtn" onclick="nextStep()">
+        YES 😏
     </button>
+
+
+    <div id="finalText">
+        D-I-L vs F-I-L 😂💀
+    </div>
+
+
+
+    <!-- ========================================= -->
+    <!-- MAIN SVG SCENE                            -->
+    <!-- ========================================= -->
+
+    <svg
+        id="scene"
+        viewBox="0 0 1100 650"
+        xmlns="http://www.w3.org/2000/svg"
+    >
+
+
+        <!-- ===================================== -->
+        <!-- SKY                                   -->
+        <!-- ===================================== -->
+
+        <rect
+            x="0"
+            y="0"
+            width="1100"
+            height="650"
+            fill="#bdeeff"
+        />
+
+
+        <!-- SUN -->
+
+        <circle
+            cx="950"
+            cy="100"
+            r="55"
+            fill="#ffd54f"
+        />
+
+
+        <!-- CLOUDS -->
+
+        <g fill="white" opacity="0.9">
+
+            <circle cx="150" cy="100" r="35"/>
+            <circle cx="190" cy="90" r="45"/>
+            <circle cx="235" cy="105" r="32"/>
+
+            <rect
+                x="150"
+                y="105"
+                width="90"
+                height="30"
+                rx="15"
+            />
+
+
+            <circle cx="650" cy="90" r="30"/>
+            <circle cx="685" cy="75" r="40"/>
+            <circle cx="730" cy="95" r="30"/>
+
+            <rect
+                x="650"
+                y="95"
+                width="85"
+                height="25"
+                rx="15"
+            />
+
+        </g>
+
+
+
+        <!-- ===================================== -->
+        <!-- HOUSE                                 -->
+        <!-- ===================================== -->
+
+        <g>
+
+            <rect
+                x="20"
+                y="210"
+                width="280"
+                height="250"
+                fill="#ffe0b2"
+                stroke="#333"
+                stroke-width="5"
+            />
+
+            <polygon
+                points="0,215 160,80 320,215"
+                fill="#ef5350"
+                stroke="#333"
+                stroke-width="5"
+            />
+
+            <rect
+                x="120"
+                y="330"
+                width="75"
+                height="130"
+                fill="#8d6e63"
+                stroke="#333"
+                stroke-width="5"
+            />
+
+            <circle
+                cx="180"
+                cy="395"
+                r="6"
+                fill="#ffd54f"
+            />
+
+            <rect
+                x="45"
+                y="275"
+                width="65"
+                height="65"
+                fill="#81d4fa"
+                stroke="#333"
+                stroke-width="5"
+            />
+
+            <line
+                x1="77"
+                y1="275"
+                x2="77"
+                y2="340"
+                stroke="#333"
+                stroke-width="4"
+            />
+
+            <line
+                x1="45"
+                y1="307"
+                x2="110"
+                y2="307"
+                stroke="#333"
+                stroke-width="4"
+            />
+
+        </g>
+
+
+
+        <!-- ===================================== -->
+        <!-- GROUND                                -->
+        <!-- ===================================== -->
+
+        <rect
+            x="0"
+            y="470"
+            width="1100"
+            height="180"
+            fill="#8bc34a"
+        />
+
+        <path
+            d="M0 500 Q150 470 300 500 T600 500 T900 500 T1100 500"
+            fill="none"
+            stroke="#6d9f35"
+            stroke-width="5"
+        />
+
+
+
+        <!-- ================================================= -->
+        <!-- DIL / DAUGHTER                                   -->
+        <!-- ================================================= -->
+
+        <g id="daughter">
+
+
+            <!-- ================================= -->
+            <!-- LEFT LEG                          -->
+            <!-- ================================= -->
+
+            <g id="daughterLegLeft">
+
+                <path
+                    d="M425 445 L405 515"
+                    stroke="#333"
+                    stroke-width="18"
+                    stroke-linecap="round"
+                />
+
+                <path
+                    d="M405 515 Q425 530 448 515"
+                    fill="none"
+                    stroke="#333"
+                    stroke-width="12"
+                    stroke-linecap="round"
+                />
+
+            </g>
+
+
+
+            <!-- ================================= -->
+            <!-- RIGHT LEG                         -->
+            <!-- ================================= -->
+
+            <g id="daughterLegRight">
+
+                <path
+                    d="M485 445 L510 515"
+                    stroke="#333"
+                    stroke-width="18"
+                    stroke-linecap="round"
+                />
+
+                <path
+                    d="M495 515 Q520 530 540 515"
+                    fill="none"
+                    stroke="#333"
+                    stroke-width="12"
+                    stroke-linecap="round"
+                />
+
+            </g>
+
+
+
+            <!-- ================================= -->
+            <!-- DIL BODY                          -->
+            <!-- ================================= -->
+
+            <path
+                d="
+                M405 325
+                Q450 305 495 325
+                L515 450
+                Q450 470 385 450
+                Z
+                "
+                fill="#ff80ab"
+                stroke="#333"
+                stroke-width="5"
+            />
+
+
+            <!-- SARI FOLDS -->
+
+            <path
+                d="M420 340 Q450 380 405 445"
+                fill="none"
+                stroke="#d6336c"
+                stroke-width="5"
+            />
+
+            <path
+                d="M450 335 Q475 390 450 455"
+                fill="none"
+                stroke="#d6336c"
+                stroke-width="5"
+            />
+
+            <path
+                d="M480 340 Q500 390 490 445"
+                fill="none"
+                stroke="#d6336c"
+                stroke-width="5"
+            />
+
+
+            <!-- ================================= -->
+            <!-- D-I-L                             -->
+            <!-- ================================= -->
+
+            <text
+                x="450"
+                y="395"
+                text-anchor="middle"
+                font-size="27"
+                font-weight="1000"
+                font-family="Arial, Helvetica, sans-serif"
+                fill="#111"
+                stroke="white"
+                stroke-width="3"
+                paint-order="stroke"
+            >
+                D-I-L
+            </text>
+
+
+
+            <!-- ================================= -->
+            <!-- DIL HEAD                          -->
+            <!-- ================================= -->
+
+            <circle
+                cx="450"
+                cy="270"
+                r="55"
+                fill="#f6c7a5"
+                stroke="#333"
+                stroke-width="5"
+            />
+
+
+            <!-- HAIR -->
+
+            <path
+                d="
+                M400 270
+                Q395 210 450 200
+                Q505 210 500 270
+                Q490 240 475 235
+                Q450 260 425 235
+                Q415 255 400 270
+                "
+                fill="#3e2723"
+                stroke="#333"
+                stroke-width="5"
+            />
+
+
+            <!-- HAIR BUN -->
+
+            <circle
+                cx="500"
+                cy="215"
+                r="22"
+                fill="#3e2723"
+                stroke="#333"
+                stroke-width="5"
+            />
+
+
+            <!-- EYES -->
+
+            <circle
+                cx="430"
+                cy="270"
+                r="6"
+                fill="#111"
+            />
+
+            <circle
+                cx="470"
+                cy="270"
+                r="6"
+                fill="#111"
+            />
+
+
+            <!-- EYEBROWS -->
+
+            <line
+                x1="420"
+                y1="255"
+                x2="440"
+                y2="260"
+                stroke="#333"
+                stroke-width="6"
+                stroke-linecap="round"
+            />
+
+            <line
+                x1="460"
+                y1="260"
+                x2="480"
+                y2="255"
+                stroke="#333"
+                stroke-width="6"
+                stroke-linecap="round"
+            />
+
+
+            <!-- MOUTH -->
+
+            <path
+                d="M430 292 Q450 305 475 290"
+                fill="none"
+                stroke="#333"
+                stroke-width="5"
+                stroke-linecap="round"
+            />
+
+
+
+            <!-- ================================= -->
+            <!-- LEFT ARM                          -->
+            <!-- ================================= -->
+
+            <g id="daughterArmLeft">
+
+                <path
+                    d="M405 340 L350 390"
+                    stroke="#f6c7a5"
+                    stroke-width="18"
+                    stroke-linecap="round"
+                />
+
+                <circle
+                    cx="345"
+                    cy="395"
+                    r="12"
+                    fill="#f6c7a5"
+                    stroke="#333"
+                    stroke-width="4"
+                />
+
+            </g>
+
+
+
+            <!-- ================================= -->
+            <!-- RIGHT ARM + STICK                 -->
+            <!-- ================================= -->
+
+            <g id="daughterArmRight">
+
+                <path
+                    d="M495 340 L545 390"
+                    stroke="#f6c7a5"
+                    stroke-width="18"
+                    stroke-linecap="round"
+                />
+
+                <circle
+                    cx="550"
+                    cy="395"
+                    r="12"
+                    fill="#f6c7a5"
+                    stroke="#333"
+                    stroke-width="4"
+                />
+
+
+                <!-- STICK -->
+
+                <line
+                    x1="550"
+                    y1="395"
+                    x2="620"
+                    y2="290"
+                    stroke="#795548"
+                    stroke-width="13"
+                    stroke-linecap="round"
+                />
+
+                <line
+                    x1="550"
+                    y1="395"
+                    x2="620"
+                    y2="290"
+                    stroke="#a1887f"
+                    stroke-width="4"
+                    stroke-linecap="round"
+                />
+
+            </g>
+
+
+
+            <!-- ANGRY MOTION -->
+
+            <g
+                class="motion"
+                fill="none"
+                stroke="#e91e63"
+                stroke-width="6"
+                stroke-linecap="round"
+            >
+
+                <path d="M350 250 L320 230"/>
+                <path d="M350 270 L315 270"/>
+                <path d="M350 290 L320 305"/>
+
+            </g>
+
+        </g>
+
+
+
+        <!-- ================================================= -->
+        <!-- FIL / BAUJI                                     -->
+        <!-- ================================================= -->
+
+        <g id="father">
+
+
+            <!-- ================================= -->
+            <!-- LEFT LEG                          -->
+            <!-- ================================= -->
+
+            <g id="fatherLegLeft">
+
+                <path
+                    d="M775 445 L750 515"
+                    stroke="#333"
+                    stroke-width="20"
+                    stroke-linecap="round"
+                />
+
+                <path
+                    d="M740 515 Q765 530 790 515"
+                    fill="none"
+                    stroke="#333"
+                    stroke-width="13"
+                    stroke-linecap="round"
+                />
+
+            </g>
+
+
+
+            <!-- ================================= -->
+            <!-- RIGHT LEG                         -->
+            <!-- ================================= -->
+
+            <g id="fatherLegRight">
+
+                <path
+                    d="M835 445 L865 515"
+                    stroke="#333"
+                    stroke-width="20"
+                    stroke-linecap="round"
+                />
+
+                <path
+                    d="M850 515 Q875 530 900 515"
+                    fill="none"
+                    stroke="#333"
+                    stroke-width="13"
+                    stroke-linecap="round"
+                />
+
+            </g>
+
+
+
+            <!-- ================================= -->
+            <!-- FIL KURTA                         -->
+            <!-- ================================= -->
+
+            <path
+                d="
+                M755 325
+                Q800 305 845 325
+                L870 450
+                Q805 470 740 450
+                Z
+                "
+                fill="#90caf9"
+                stroke="#333"
+                stroke-width="5"
+            />
+
+
+            <!-- KURTA CENTER -->
+
+            <line
+                x1="800"
+                y1="325"
+                x2="800"
+                y2="450"
+                stroke="#5c6bc0"
+                stroke-width="4"
+            />
+
+
+            <!-- ================================= -->
+            <!-- F-I-L                             -->
+            <!-- ================================= -->
+
+            <text
+                x="805"
+                y="395"
+                text-anchor="middle"
+                font-size="27"
+                font-weight="1000"
+                font-family="Arial, Helvetica, sans-serif"
+                fill="#111"
+                stroke="white"
+                stroke-width="3"
+                paint-order="stroke"
+            >
+                F-I-L
+            </text>
+
+
+
+            <!-- ================================= -->
+            <!-- BAUJI HEAD                        -->
+            <!-- ================================= -->
+
+            <circle
+                cx="800"
+                cy="265"
+                r="55"
+                fill="#f6c7a5"
+                stroke="#333"
+                stroke-width="5"
+            />
+
+
+
+            <!-- ================================= -->
+            <!-- HALF-BALD WHITE HAIR              -->
+            <!-- ================================= -->
+
+            <!-- LEFT WHITE SIDE HAIR -->
+
+            <path
+                d="
+                M748 265
+                Q748 220 780 210
+                Q770 235 775 255
+                Q770 275 755 292
+                Q748 282 748 265
+                "
+                fill="#ffffff"
+                stroke="#333"
+                stroke-width="4"
+            />
+
+
+            <!-- RIGHT WHITE SIDE HAIR -->
+
+            <path
+                d="
+                M852 265
+                Q852 220 820 210
+                Q830 235 825 255
+                Q830 275 845 292
+                Q852 282 852 265
+                "
+                fill="#ffffff"
+                stroke="#333"
+                stroke-width="4"
+            />
+
+
+            <!-- WHITE HAIR BAND AT BACK -->
+
+            <path
+                d="
+                M755 245
+                Q760 210 800 202
+                Q840 210 845 245
+                L832 230
+                Q800 220 768 230
+                Z
+                "
+                fill="#ffffff"
+                stroke="#333"
+                stroke-width="4"
+            />
+
+
+            <!-- BALD TOP -->
+
+            <ellipse
+                cx="800"
+                cy="225"
+                rx="38"
+                ry="27"
+                fill="#f6c7a5"
+            />
+
+
+            <!-- WHITE HAIR STRANDS -->
+
+            <path
+                d="M760 225 L775 240"
+                stroke="#ffffff"
+                stroke-width="5"
+                stroke-linecap="round"
+            />
+
+            <path
+                d="M755 235 L772 248"
+                stroke="#ffffff"
+                stroke-width="5"
+                stroke-linecap="round"
+            />
+
+            <path
+                d="M840 225 L825 240"
+                stroke="#ffffff"
+                stroke-width="5"
+                stroke-linecap="round"
+            />
+
+            <path
+                d="M845 235 L828 248"
+                stroke="#ffffff"
+                stroke-width="5"
+                stroke-linecap="round"
+            />
+
+
+
+            <!-- ================================= -->
+            <!-- EARS                              -->
+            <!-- ================================= -->
+
+            <circle
+                cx="745"
+                cy="270"
+                r="14"
+                fill="#f6c7a5"
+                stroke="#333"
+                stroke-width="4"
+            />
+
+            <circle
+                cx="855"
+                cy="270"
+                r="14"
+                fill="#f6c7a5"
+                stroke="#333"
+                stroke-width="4"
+            />
+
+
+
+            <!-- ================================= -->
+            <!-- GLASSES                           -->
+            <!-- ================================= -->
+
+            <circle
+                cx="780"
+                cy="265"
+                r="20"
+                fill="none"
+                stroke="#333"
+                stroke-width="5"
+            />
+
+            <circle
+                cx="820"
+                cy="265"
+                r="20"
+                fill="none"
+                stroke="#333"
+                stroke-width="5"
+            />
+
+            <line
+                x1="800"
+                y1="265"
+                x2="800"
+                y2="265"
+                stroke="#333"
+                stroke-width="5"
+            />
+
+
+
+            <!-- EYES -->
+
+            <circle
+                cx="780"
+                cy="265"
+                r="5"
+                fill="#111"
+            />
+
+            <circle
+                cx="820"
+                cy="265"
+                r="5"
+                fill="#111"
+            />
+
+
+
+            <!-- ================================= -->
+            <!-- WHITE EYEBROWS                    -->
+            <!-- ================================= -->
+
+            <line
+                x1="765"
+                y1="245"
+                x2="790"
+                y2="250"
+                stroke="#ffffff"
+                stroke-width="6"
+                stroke-linecap="round"
+            />
+
+            <line
+                x1="810"
+                y1="250"
+                x2="835"
+                y2="245"
+                stroke="#ffffff"
+                stroke-width="6"
+                stroke-linecap="round"
+            />
+
+
+
+            <!-- ================================= -->
+            <!-- NOSE                              -->
+            <!-- ================================= -->
+
+            <path
+                d="M798 268 L792 285 L802 285"
+                fill="none"
+                stroke="#333"
+                stroke-width="4"
+                stroke-linecap="round"
+            />
+
+
+
+            <!-- ================================= -->
+            <!-- WHITE MUSTACHE                    -->
+            <!-- ================================= -->
+
+            <path
+                d="
+                M800 292
+                Q785 282 775 295
+                Q785 307 800 298
+                Q815 307 825 295
+                Q815 282 800 292
+                "
+                fill="#ffffff"
+                stroke="#333"
+                stroke-width="3"
+            />
+
+
+
+            <!-- ================================= -->
+            <!-- PANIC MOUTH                       -->
+            <!-- ================================= -->
+
+            <ellipse
+                cx="800"
+                cy="310"
+                rx="16"
+                ry="11"
+                fill="#333"
+            />
+
+
+
+            <!-- ================================= -->
+            <!-- LEFT ARM                          -->
+            <!-- ================================= -->
+
+            <g id="fatherArmLeft">
+
+                <path
+                    d="M755 340 L705 390"
+                    stroke="#f6c7a5"
+                    stroke-width="20"
+                    stroke-linecap="round"
+                />
+
+                <circle
+                    cx="700"
+                    cy="395"
+                    r="13"
+                    fill="#f6c7a5"
+                    stroke="#333"
+                    stroke-width="4"
+                />
+
+            </g>
+
+
+
+            <!-- ================================= -->
+            <!-- RIGHT ARM                         -->
+            <!-- ================================= -->
+
+            <g id="fatherArmRight">
+
+                <path
+                    d="M845 340 L900 390"
+                    stroke="#f6c7a5"
+                    stroke-width="20"
+                    stroke-linecap="round"
+                />
+
+                <circle
+                    cx="905"
+                    cy="395"
+                    r="13"
+                    fill="#f6c7a5"
+                    stroke="#333"
+                    stroke-width="4"
+                />
+
+            </g>
+
+
+
+            <!-- ================================= -->
+            <!-- PANIC MOTION                      -->
+            <!-- ================================= -->
+
+            <g
+                class="motion"
+                fill="none"
+                stroke="#2196f3"
+                stroke-width="6"
+                stroke-linecap="round"
+            >
+
+                <path d="M900 245 L930 225"/>
+                <path d="M905 265 L940 265"/>
+                <path d="M900 285 L930 305"/>
+
+            </g>
+
+
+
+            <!-- ================================= -->
+            <!-- SWEAT DROPS                       -->
+            <!-- ================================= -->
+
+            <g
+                class="sweat"
+                fill="#29b6f6"
+            >
+
+                <path
+                    d="
+                    M865 230
+                    Q875 215 885 230
+                    Q885 245 875 245
+                    Q865 245 865 230
+                    "
+                />
+
+                <path
+                    d="
+                    M720 235
+                    Q730 220 740 235
+                    Q740 250 730 250
+                    Q720 250 720 235
+                    "
+                />
+
+            </g>
+
+        </g>
+
+
+
+        <!-- ===================================== -->
+        <!-- RUNNING MOTION LINES                  -->
+        <!-- ===================================== -->
+
+        <g
+            class="motion"
+            fill="none"
+            stroke="#555"
+            stroke-width="7"
+            stroke-linecap="round"
+        >
+
+            <path d="M560 470 L600 470"/>
+            <path d="M575 490 L620 490"/>
+
+            <path d="M650 470 L690 470"/>
+            <path d="M640 490 L680 490"/>
+
+        </g>
+
+
+
+        <!-- ===================================== -->
+        <!-- DIL SPEECH BUBBLE                     -->
+        <!-- ===================================== -->
+
+        <path
+            d="
+            M280 150
+            Q280 105 330 105
+            L500 105
+            Q550 105 550 150
+            L550 185
+            Q550 225 500 225
+            L365 225
+            L330 255
+            L335 225
+            L330 225
+            Q280 225 280 185
+            Z
+            "
+            fill="white"
+            stroke="#333"
+            stroke-width="5"
+        />
+
+
+        <text
+            x="415"
+            y="145"
+            text-anchor="middle"
+            font-size="20"
+            font-weight="900"
+        >
+            STOP RUNNING,
+        </text>
+
+        <text
+            x="415"
+            y="175"
+            text-anchor="middle"
+            font-size="20"
+            font-weight="900"
+        >
+            BAUJI!!! 😂
+        </text>
+
+
+
+        <!-- ===================================== -->
+        <!-- FIL SPEECH BUBBLE                     -->
+        <!-- ===================================== -->
+
+        <path
+            d="
+            M690 110
+            Q690 70 735 70
+            L960 70
+            Q1005 70 1005 110
+            L1005 160
+            Q1005 200 960 200
+            L835 200
+            L800 230
+            L805 200
+            L735 200
+            Q690 200 690 160
+            Z
+            "
+            fill="white"
+            stroke="#333"
+            stroke-width="5"
+        />
+
+
+        <text
+            x="850"
+            y="115"
+            text-anchor="middle"
+            font-size="20"
+            font-weight="900"
+        >
+            BAHUJI,
+        </text>
+
+        <text
+            x="850"
+            y="145"
+            text-anchor="middle"
+            font-size="20"
+            font-weight="900"
+        >
+            PLEASE!!! 😭
+        </text>
+
+
+
+        <!-- ===================================== -->
+        <!-- BONK                                  -->
+        <!-- ===================================== -->
+
+        <g id="bonk">
+
+            <text
+                x="650"
+                y="250"
+                font-size="55"
+                font-weight="1000"
+                fill="#e91e63"
+                stroke="white"
+                stroke-width="5"
+                paint-order="stroke"
+            >
+                BONK!
+            </text>
+
+
+            <path
+                d="M625 270 L590 250"
+                stroke="#e91e63"
+                stroke-width="8"
+                stroke-linecap="round"
+            />
+
+            <path
+                d="M650 275 L650 235"
+                stroke="#e91e63"
+                stroke-width="8"
+                stroke-linecap="round"
+            />
+
+            <path
+                d="M680 270 L710 245"
+                stroke="#e91e63"
+                stroke-width="8"
+                stroke-linecap="round"
+            />
+
+        </g>
+
+
+    </svg>
+
 </div>
 
-<div class="card" id="poemCard">
 
-<h2 class="title">🌹 Just for You 🌹</h2>
 
-<div class="poem">
-
-✨ इस संसार में कर्मों की क्या विचित्र माया है,<br>
-मुझ कोटा के लड़के को, आप दिल्ली की उत्तम कन्या से मिलवाया है। ❤️<br><br>
-
-🌸 न जाने किन अच्छे कर्मों के फल स्वरूप मुझे आपसे मिलने का मौका मिला,<br>
-कई पुण्य कर्मों का उदय हुआ तब जाके मुझे ये सौभाग्य मिला। 💖<br><br>
-
-🌹 कुदरत ने भी क्या खूब खेल रचाया है,<br>
-आपसे मुलाक़ात करने के लिए मुझे 6 दिनों का लंबा इंतज़ार कराया है। ⏳❤️<br><br>
-
-💫 आपसे जब आमने-सामने मुलाक़ात हुई तो यही पाया है,<br>
-इस संसार में हर नायाब चीज़ को पाने में समय लगता है। 🌷<br><br>
-
-🙏 मैं अपनी क्या बात करूँ, मैं धन्य हूँ जो मुझे “श्रेष्ठ” जिन धर्म मिला,<br>
-क्या उत्तम संयोग है मेरा, दोनों हाथों की “रेखा” में “मणि” का “M” मिला। 💎❤️<br><br>
-
-🌺 माँ के बाद जिन 2 कन्याओं का मेरे जीवन में उच्च स्थान है,<br>
-संयोग ऐसा है कि उन दोनों का Birthday एक ही दिन 8 March को आता है। 🎂💐<br><br>
-
-✈️ आपकी hobby traveling में आपका travel buddy<br>
-और योगा में आपका yoga partner बनना चाहता हूँ। 🧘❤️<br>
-
-📚 आपकी reading में आप मेरी वक्ता बनें,<br>
-और मैं आपका श्रोता बनना चाहता हूँ। 💞<br><br>
-
-🤝 सुख में आपका साथी बनकर,<br>
-दुख में आपकी ढाल बनना चाहता हूँ। 🛡️❤️<br>
-
-🌍 इस नायाब मनुष्य जीवन को<br>
-आपके साथ व्यतीत करना चाहता हूँ। 💖<br><br>
-
-✨ मैं सर्व गुण संपन्न तो नहीं,<br>
-क्योंकि इस पंचम काल में जो जन्मा हूँ,<br>
-
-लेकिन आपको हमेशा साता में रखूँगा,<br>
-ख़ुद पर इतना एतबार रखता हूँ। ❤️🙏<br><br>
-
-💍 आपका जीवन भर के लिए हाथ थामना चाहता हूँ,<br>
-साथ चाहता हूँ, बस इसी की इच्छा करता हूँ।<br><br>
-
-🌎 इस लोक से पर लोक तक का,<br>
-🌄 भरत क्षेत्र से विदेह क्षेत्र तक का,<br>
-🌟 और मनुष्य लोक से सिद्ध लोक तक का ये सफ़र,<br>
-
-❤️ आपके साथ समाप्त करना चाहता हूँ । ❤️
-
-</div>
-
-<div class="end">
-🌹 Forever With You 🌹
-</div>
-
-</div>
-
-</div>
+<!-- ========================================= -->
+<!-- JAVASCRIPT                               -->
+<!-- ========================================= -->
 
 <script>
 
-function showPoem(){
-    document.getElementById("intro").style.display="none";
-    document.getElementById("poemCard").style.display="block";
+let step = 0;
+
+
+function nextStep() {
+
+    step++;
+
+    const message =
+        document.getElementById("message");
+
+    const button =
+        document.getElementById("nextBtn");
+
+    const scene =
+        document.getElementById("scene");
+
+    const finalText =
+        document.getElementById("finalText");
+
+    const bonk =
+        document.getElementById("bonk");
+
+
+    /* ================================= */
+    /* STEP 1                            */
+    /* ================================= */
+
+    if (step === 1) {
+
+        message.innerHTML =
+            "You actually dare to see what's coming?! 😳";
+
+        button.innerHTML =
+            "NEXT 😏";
+
+    }
+
+
+    /* ================================= */
+    /* STEP 2                            */
+    /* ================================= */
+
+    else if (step === 2) {
+
+        message.innerHTML =
+            "Ready to see the real shit...lol!!! 💀😂";
+
+        button.innerHTML =
+            "SHOW ME 💀";
+
+    }
+
+
+    /* ================================= */
+    /* STEP 3                            */
+    /* ================================= */
+
+    else if (step === 3) {
+
+        message.style.display = "none";
+
+        button.style.display = "none";
+
+        finalText.style.display = "block";
+
+        scene.style.display = "block";
+
+
+        /* BONK AFTER 2.5 SECONDS */
+
+        setTimeout(function() {
+
+            bonk.style.display = "block";
+
+
+            setTimeout(function() {
+
+                bonk.style.display = "none";
+
+            }, 700);
+
+        }, 2500);
+
+    }
+
 }
-
-function createHeart(){
-    const heart=document.createElement("div");
-    heart.className="heart";
-    heart.innerHTML=Math.random()>0.5 ? "❤️" : "💖";
-
-    heart.style.left=Math.random()*100+"vw";
-    heart.style.fontSize=(20+Math.random()*25)+"px";
-
-    document.body.appendChild(heart);
-
-    setTimeout(()=>{
-        heart.remove();
-    },8000);
-}
-
-setInterval(createHeart,500);
 
 </script>
 
